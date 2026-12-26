@@ -1,0 +1,5 @@
+Cluster,segment,customers,avg_tenure,avg_monthly,avg_total,avg_services,churn_pct
+0,Established Low-Spend,1531,30.62,21.1,665.16,0.0,7.38
+1,Established High-Spend,2025,59.65,90.39,5380.9,4.1,13.33
+2,New / Early-Life High-Spend,1844,15.57,84.81,1345.92,1.63,57.32
+3,New / Early-Life Mid-Spend,1643,19.24,51.35,1010.11,1.86,26.11

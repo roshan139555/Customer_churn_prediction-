@@ -1,0 +1,13 @@
+Tuned model, test set
+Confusion matrix [[TN FP],[FN TP]]:
+[[772 263]
+ [ 80 294]]
+
+              precision    recall  f1-score   support
+
+          No       0.91      0.75      0.82      1035
+         Yes       0.53      0.79      0.63       374
+
+    accuracy                           0.76      1409
+   macro avg       0.72      0.77      0.72      1409
+weighted avg       0.81      0.76      0.77      1409

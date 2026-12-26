@@ -1,0 +1,12 @@
+{
+  "model": "Random Forest",
+  "best_params": {
+    "model__max_depth": null,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 10,
+    "model__n_estimators": 300
+  },
+  "best_cv_f1": 0.6363,
+  "mean_predicted_probability_test": 0.4052,
+  "actual_churn_rate_test": 0.2654
+}
