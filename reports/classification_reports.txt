@@ -23,19 +23,19 @@ weighted avg       0.80      0.75      0.77      1409
 Random Forest
               precision    recall  f1-score   support
 
-          No       0.90      0.76      0.83      1035
-         Yes       0.54      0.78      0.64       374
+          No       0.89      0.78      0.83      1035
+         Yes       0.55      0.74      0.63       374
 
     accuracy                           0.77      1409
-   macro avg       0.72      0.77      0.73      1409
-weighted avg       0.81      0.77      0.78      1409
+   macro avg       0.72      0.76      0.73      1409
+weighted avg       0.80      0.77      0.78      1409
 
 
 K-Nearest Neighbors
               precision    recall  f1-score   support
 
           No       0.84      0.86      0.85      1035
-         Yes       0.59      0.56      0.58       374
+         Yes       0.59      0.56      0.57       374
 
     accuracy                           0.78      1409
    macro avg       0.72      0.71      0.71      1409
